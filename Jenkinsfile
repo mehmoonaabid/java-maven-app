@@ -2,10 +2,15 @@
 pipeline {
     agent any
 
+    environment {
+        NEW_VERSION = '1.3.0'
+    }
+
     stages {
         stage('Build') {
             steps {
                 echo 'building the application...'
+                echo "version: ${NEW_VERSION}"
             }
         }
 
@@ -34,4 +39,5 @@ pipeline {
         }
     }
 }
+
 
