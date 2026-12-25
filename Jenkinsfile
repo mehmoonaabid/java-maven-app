@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -11,7 +12,6 @@ pipeline {
         stage('Test') {
             steps {
                 echo 'testing the application...'
-                error("Forcing failure in test stage")
             }
         }
 
