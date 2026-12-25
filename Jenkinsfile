@@ -2,10 +2,15 @@
 pipeline {
     agent any
 
+    tools {
+        maven 'Maven'
+    }
+
     stages {
         stage('Build') {
             steps {
-                echo 'building the application...'
+                echo "Building the application..."
+                sh 'mvn package'
             }
         }
 
